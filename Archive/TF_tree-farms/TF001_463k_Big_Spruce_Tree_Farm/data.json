@@ -340,8 +340,8 @@
         "type": "discord-in-guild",
         "id": "873194717519683594",
         "username": "dreaminggalaxy",
-        "iconURL": "https://cdn.discordapp.com/avatars/873194717519683594/68133ff073588d5b92212720d775614b.webp",
-        "displayName": "Dreaming Galaxy"
+        "displayName": "Dreaming Galaxy",
+        "iconURL": "https://cdn.discordapp.com/avatars/873194717519683594/8e559e7af7bce9846017a6501e96be0d.webp"
       },
       "matches": [
         "<@873194717519683594>"
